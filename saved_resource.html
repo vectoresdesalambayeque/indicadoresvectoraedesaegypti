@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!-- saved from url=(0012)about:srcdoc -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <style>
+    html, body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      background: transparent;
+    }
+    .badge, .badge * { box-sizing: border-box; }
+    .badge {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      display: flex;
+      width: 140px;
+      height: 34px;
+      align-items: center;
+      color: #525252;
+      background: #fff;
+      border: 1px solid rgba(0, 0, 0, .1);
+      border-radius: 7px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, .03);
+      font: 500 12px/16px Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .badge a {
+      display: flex;
+      height: 100%;
+      align-items: center;
+      gap: 6px;
+      padding: 0 9px;
+      color: #525252;
+      font: inherit;
+      text-decoration: none;
+    }
+    .badge span { white-space: nowrap; }
+    .badge img {
+      display: block;
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+    }
+    .badge strong {
+      color: #2563eb;
+      font: inherit;
+      font-weight: 600;
+    }
+    .badge button {
+      appearance: none;
+      display: grid;
+      position: absolute;
+      top: -9px;
+      right: -9px;
+      width: 20px;
+      height: 20px;
+      min-width: 0;
+      min-height: 0;
+      max-width: none;
+      max-height: none;
+      margin: 0;
+      padding: 0;
+      place-items: center;
+      color: #737373;
+      background: #fff;
+      border: 1px solid rgba(0, 0, 0, .1);
+      border-radius: 50%;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, .08);
+      font: inherit;
+      line-height: 1;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .badge button svg {
+      display: block;
+      width: 12px;
+      height: 12px;
+      stroke: currentColor;
+    }
+    .badge a:focus-visible,
+    .badge button:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+    .badge:hover button,
+    .badge:focus-within button {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+    @media (hover: none) {
+      .badge button {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="badge">
+    <a href="https://julius.ai/?utm_source=shared_artifact&amp;ref=GNFXCFQ3FWYN" target="_blank" rel="noopener noreferrer">
+      <img src="https://joserivasgelacio17.julius.site/favicon.ico" width="16" height="16" alt="">
+      <span>Made with <strong>Julius</strong></span>
+    </a>
+    <button type="button" aria-label="Dismiss Made with Julius badge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18"></path>
+      </svg>
+    </button>
+  </div>
+<script>
+  (function () {
+    var dismiss = document.querySelector('button');
+    if (dismiss) {
+      dismiss.addEventListener('click', function () {
+        var frame = window.frameElement;
+        if (frame) frame.remove();
+      });
+    }
+  })();
+</script>
+
+
+</body></html>
